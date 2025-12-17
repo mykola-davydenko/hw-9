@@ -1,0 +1,92 @@
+/* body.dark{
+    background-color: black;
+}
+
+body{
+    transition: .5s ease-in-out;
+}
+
+
+.box{
+    width: 100px;
+    height: 40px;
+    border-radius: 20px;
+    outline: 1px solid black;
+    position: relative;
+}
+
+.check{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: aqua;
+    outline: 1px solid black;
+    transition: 1s ease-in-out transform;
+}
+
+.active{
+    transform: translateX(60px);
+} */
+
+
+
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.js-form {
+  background-color: antiquewhite;
+  padding: 15px;
+  border-radius: 10px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.js-form input, .js-form button {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid gray;
+  font-size: 14px;
+}
+
+.js-form button {
+  background-color: blue;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.js-list {
+  width: 300px;
+  margin-top: 15px;
+  padding: 0;
+  list-style: none;
+}
+
+.js-list .item {
+  background-color: #fff;
+  border: 1px solid gray;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 8px;
+}
+
+.js-list button {
+  margin-right: 5px;
+  padding: 4px 6px;
+  font-size: 12px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}
